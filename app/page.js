@@ -38,18 +38,13 @@ export default function HomePage() {
 
       {/* Bio */}
       <section className="max-w-site mx-auto px-6 py-16 md:py-24">
-        <div className="grid md:grid-cols-12 gap-10">
-          <div className="md:col-span-4">
-            <p className="type-label text-muted">About</p>
-          </div>
-          <div className="md:col-span-8 max-w-3xl">
-            {site.bio.map((p, i) => (
-              <p key={i} className={i === 0 ? 'type-lead mb-6' : 'type-body text-muted mb-6'}>{p}</p>
-            ))}
-            <Link href="/about" className="type-small font-semibold underline underline-offset-4">
-              Read full bio
-            </Link>
-          </div>
+        <div className="max-w-3xl mx-auto text-center">
+          {site.bio.map((p, i) => (
+            <p key={i} className={i === 0 ? 'type-lead mb-6' : 'type-body text-muted mb-6'}>{p}</p>
+          ))}
+          <Link href="/about" className="type-small font-semibold underline underline-offset-4">
+            Read full bio
+          </Link>
         </div>
       </section>
     </>
