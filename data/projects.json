@@ -1,0 +1,21 @@
+{
+  "phd": {
+    "title": "Doctoral research",
+    "institution": "Macquarie University",
+    "years": "From 2027",
+    "supervisors": "Julian Droogan and Adam Lockyer",
+    "funding": "Full scholarship",
+    "summary": [
+      "Placeholder: thesis title and a short summary of the project to come."
+    ]
+  },
+  "past": [
+    {
+      "title": "Placeholder past project",
+      "venue": "Role, Organisation",
+      "year": "2023–2025",
+      "description": "Short description of the project and her contribution.",
+      "url": ""
+    }
+  ]
+}

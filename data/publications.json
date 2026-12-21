@@ -1,0 +1,82 @@
+{
+  "papers": [
+    {
+      "type": "Book chapter",
+      "title": "The role of NGOs in preventing violent extremism: What Mozambique can learn from Kenya and Nigeria",
+      "authors": "Ras, I.",
+      "venue": "In Responding to Violent and Hateful Extremism. Routledge",
+      "year": "2024",
+      "description": "Draws on NGOs working in Nigeria, Kenya and Mozambique to examine the drivers of violent and hateful extremism, and what Mozambique, which has no national PVE action plan, can learn from its neighbours.",
+      "url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003510512-8/role-ngos-preventing-violent-extremism-mozambique-learn-kenya-nigeria-isel-ras"
+    },
+    {
+      "type": "Research paper",
+      "title": "Digital vigilantism, social media and cyber criminality",
+      "authors": "Allen, K., & van Zyl, I.",
+      "venue": "ENACT Research Paper 20",
+      "year": "2020",
+      "description": "Case studies from Kenya and South Africa on how influencers use doxing, hounding and online shaming, drawing on more than 300,000 Twitter conversations.",
+      "url": "https://static1.squarespace.com/static/5b7ea2794cde7a79e7c00582/t/64c8fc9ef49b9b51a96e7b26/1690893470970/dogital+vigilantism.pdf"
+    },
+    {
+      "type": "Research paper",
+      "title": "Who's watching who? Biometric surveillance in Kenya and South Africa",
+      "authors": "Allen, K., & van Zyl, I.",
+      "venue": "ENACT Research Paper 17",
+      "year": "2020",
+      "description": "Maps the use of biometric and CCTV surveillance in Kenya and South Africa, covering function creep, algorithmic bias, data security and gaps in regulation.",
+      "url": "https://enact-africa.s3.amazonaws.com/site/uploads/2020-11-11-biometrics-research-paper.pdf"
+    },
+    {
+      "type": "Report",
+      "title": "Preventing violent extremism: The role of communications",
+      "authors": "van Zyl, I.",
+      "venue": "Institute for Security Studies (ISS)",
+      "year": "2020",
+      "url": ""
+    },
+    {
+      "type": "Report",
+      "title": "Preventing violent extremism in East Africa: Lessons from Kenya, Somalia, Tanzania and Uganda",
+      "authors": "van Zyl, I.",
+      "venue": "ISS East Africa Report, 2019(26), 1–34",
+      "year": "2019",
+      "url": "https://journals.co.za/doi/abs/10.10520/EJC-1d2e371f23"
+    },
+    {
+      "type": "Report",
+      "title": "Preventing extremism in West and Central Africa: Lessons from Burkina Faso, Cameroon, Chad, Mali, Niger and Nigeria",
+      "authors": "van Zyl, I., & Frank, C.",
+      "venue": "ISS West Africa Report, 2018(23), 1–48",
+      "year": "2018",
+      "description": "Looks at selected P/CVE projects: their objectives, target groups, theories of change, evaluation, funding and lessons learned.",
+      "url": "https://journals.co.za/doi/abs/10.10520/EJC-14867b75d3"
+    },
+    {
+      "type": "Report",
+      "title": "Preventing extremism in the Horn of Africa: Preliminary findings from Kenya, Somalia, Tanzania and Uganda",
+      "authors": "Reva, D., Frank, C., & van Zyl, I.",
+      "venue": "Institute for Security Studies (ISS)",
+      "year": "2018",
+      "description": "Preliminary findings from 42 P/CVE projects run by 32 organisations across four countries.",
+      "url": "https://issafrica.s3.amazonaws.com/site/uploads/other-cve-east-africa.pdf"
+    }
+  ],
+  "commentary": [
+    { "year": "27 Oct 2026", "title": "To secure supply, Australia needs to engage with Africa's mineral sovereignty", "venue": "The Strategist (ASPI)", "description": "Why Canberra should work with African governments and the African Union on mineral sovereignty instead of leaving it to mining companies.", "url": "https://www.aspistrategist.org.au/to-secure-supply-australia-needs-to-engage-with-africas-mineral-sovereignty/" },
+    { "year": "18 Oct 2026", "title": "From Malmesbury to Umhlali, SA has now seen both faces of nihilistic violent extremism", "authors": "with Amiee Taylor", "venue": "Daily Maverick", "description": "Two South African cases show both the networked and the lone-actor forms of nihilistic violent extremism, and the gaps in how the system responds.", "url": "https://www.dailymaverick.co.za/article/2026-10-18-from-malmesbury-to-umhlali-sa-has-now-seen-both-faces-of-nihilistic-violent-extremism/" },
+    { "year": "16 Oct 2026", "title": "The Houthi threat that Saudi Arabia couldn't end", "venue": "The Interpreter (Lowy Institute)", "description": "A battlefield defeat has not loosened the Houthis' grip on the Red Sea chokepoints that matter to Australia's fuel security.", "url": "https://www.lowyinstitute.org/the-interpreter/the-houthi-threat-that-saudi-arabia-couldn-t-end" },
+    { "year": "8 Oct 2026", "title": "African states' mineral leverage shifts power at UN", "authors": "with Jana de Kluiver", "venue": "Business Day", "description": "How African governments are using the UN General Assembly to challenge the rules.", "url": "https://www.businessday.co.za/opinion/2026-10-08-jana-de-kluiver-and-isel-ras-african-states-mineral-leverage-shifts-power-at-un/" },
+    { "year": "7 Oct 2026", "title": "A new drug superhighway? Australia's meth now runs via southern Africa", "authors": "with Willem Els", "venue": "The Interpreter (Lowy Institute)", "description": "Mexican cartels have built meth production in southern Africa to supply Australia, so policing the Pacific harder won't close the gap.", "url": "https://www.lowyinstitute.org/the-interpreter/a-new-drug-superhighway-australia-s-meth-now-runs-via-southern-africa" },
+    { "year": "4 Oct 2026", "title": "SA's GBV crisis can't be solved in court when it starts in the classroom", "venue": "Daily Maverick", "description": "The case for school-based prevention of gender-based violence, drawing on programmes in Sierra Leone, Zimbabwe and Mozambique.", "url": "https://www.dailymaverick.co.za/opinionista/2026-10-04-sas-gbv-crisis-cant-be-solved-in-court-when-it-starts-in-the-classroom/" },
+    { "year": "15 Sep 2026", "title": "Violence without a 'why': A shocking online terror network reaches South Africa", "authors": "with Callum Jones", "venue": "Daily Maverick", "description": "Networks of nihilistic violent extremism such as 764 are reaching South African children.", "url": "https://www.dailymaverick.co.za/article/2026-09-15-violence-without-a-why-a-shocking-online-terror-network-reaches-south-africa/" },
+    { "year": "2 Jun 2026", "title": "Good Hope for shipping – none for the navy", "authors": "with Timothy Walker", "venue": "The Interpreter (Lowy Institute)", "description": "Shipping around the Cape is growing, but South Africa's navy and ports are not ready to make the most of it.", "url": "https://www.lowyinstitute.org/the-interpreter/good-hope-for-shipping-none-for-the-navy" },
+    { "year": "22 May 2026", "title": "China's influence in Africa is no longer just economic", "venue": "The Interpreter (Lowy Institute)", "description": "China's leverage in Africa now extends to diplomatic and civic pressure.", "url": "https://www.lowyinstitute.org/the-interpreter/china-s-influence-africa-no-longer-just-economic" },
+    { "year": "18 Feb 2026", "title": "The UN budget crisis is a security crisis", "authors": "with Piers Pigou", "venue": "The Interpreter (Lowy Institute)", "description": "UN funding cuts shrink peacekeeping and leave security vacuums that other powers may fill.", "url": "https://www.lowyinstitute.org/the-interpreter/un-budget-crisis-security-crisis" },
+    { "year": "2 Feb 2026", "title": "China's security offerings gain traction in Africa", "authors": "with Piers Pigou", "venue": "The Interpreter (Lowy Institute)", "description": "China's tailored, multilateral approach to security stands out in a crowded African market.", "url": "https://www.lowyinstitute.org/the-interpreter/china-s-security-offerings-gain-traction-africa" },
+    { "year": "17 Dec 2025", "title": "Boycotts, power politics, and the future of the G20", "venue": "Prospects & Perspectives (Prospect Foundation)", "description": "The Johannesburg summit showed how uneven influence in the G20 is when major powers stay away.", "url": "https://www.pf.org.tw/en/pfen/33-11726.html" },
+    { "year": "19 Nov 2025", "title": "The G20 faces a test of meaning as major powers stay away", "venue": "The Interpreter (Lowy Institute)", "description": "With major powers absent, the Johannesburg summit tests the G20's credibility.", "url": "https://www.lowyinstitute.org/the-interpreter/g20-faces-test-meaning-major-powers-stay-away" },
+    { "year": "26 Sep 2025", "title": "Show or substance? The African Union's G20 test", "authors": "with Jana de Kluiver", "venue": "The Interpreter (Lowy Institute)", "description": "The African Union needs clear priorities and should speak for the whole continent.", "url": "https://www.lowyinstitute.org/the-interpreter/show-or-substance-african-union-s-g20-test" },
+    { "year": "25 Aug 2025", "title": "Congo's mineral curse fuels US-China rivalry", "venue": "The Interpreter (Lowy Institute)", "description": "Congo's mineral wealth makes it a stage for US–China competition rather than for real stabilisation.", "url": "https://www.lowyinstitute.org/the-interpreter/congo-s-mineral-curse-fuels-us-china-rivalry" }
+  ]
+}

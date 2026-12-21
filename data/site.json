@@ -1,0 +1,29 @@
+{
+  "name": "Isel van Zyl",
+  "role": "Researcher & PhD Candidate",
+  "email": "email@example.com",
+  "links": [
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/isel-van-zyl/"
+    },
+    {
+      "label": "Google Scholar",
+      "icon": "scholar",
+      "url": "https://scholar.google.com/citations?user=ZHX1c0wAAAAJ&hl=en"
+    }
+  ],
+  "bio": [
+    "Isel van Zyl is a researcher and project manager specialising in violent extremism, conflict, and human security.",
+    "Her work focuses on state fragility, deradicalisation, and the role of non-state actors in prevention efforts across Africa. She has published widely and contributed to international policy discussions on preventing and countering violent extremism, presenting at global forums including the Global Counterterrorism Forum, UN side events, and regional policy roundtables. In 2027 she begins a PhD at Macquarie University on a full scholarship, supervised by Julian Droogan and Adam Lockyer."
+  ],
+  "interests": [
+    "Violent extremism",
+    "Conflict and human security",
+    "State fragility",
+    "Deradicalisation",
+    "Non-state actors in prevention (P/CVE)",
+    "African security"
+  ]
+}
