@@ -38,7 +38,7 @@ export default function HomePage() {
 
       {/* Bio */}
       <section className="max-w-site mx-auto px-6 py-16 md:py-24">
-        <div className="max-w-3xl mx-auto text-center">
+        <div className="max-w-3xl mx-auto">
           {site.bio.map((p, i) => (
             <p key={i} className={i === 0 ? 'type-lead mb-6' : 'type-body text-muted mb-6'}>{p}</p>
           ))}
